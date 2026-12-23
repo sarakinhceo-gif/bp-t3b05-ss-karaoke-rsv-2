@@ -204,10 +204,11 @@ footer{
 </style>
   <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <style data-post-index-reader-style="true">
-div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; padding:12px 20px; text-align:right; }
-div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; color:inherit; text-decoration:none; }
+div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
+div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style></head>
 <body><div data-post-index-navigation="true" aria-label="글 목록 안내"><a href="posts.html">글 목록</a></div>
 <header>
@@ -224,8 +225,17 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 </header>
 <main class="container">
  <article>
+<!-- bpaas-angle-batch-c1:start -->
+<section data-bpaas-angle="상수 가라오케 단계별 이용과 방문 시점 적합성">
+<h1>상수 가라오케 단계별 이용과 방문 시점 적합성</h1>
+<h2>상수 가라오케는 어떤 방문 시점과 일정에 맞춰 이용하면 좋은가요?</h2>
+<p>상수 가라오케는 예약 절차를 단계별로 밟는 것만큼 방문 시점이 내 일정과 맞는지가 중요합니다. 상수에서 앞뒤 일정과 이동 동선을 먼저 고정하면 조건별 적합성을 같은 기준으로 판단할 수 있습니다.</p>
+<p>확인 기준: 앞뒤 일정과 동선 고정 · 방문 시점 적합성 · 단계별 예약 진행. 이 페이지는 t3-상수-가라오케 클러스터 중에서도 상수 가라오케 단계별 이용과 방문 시점 적합성 각도만 다룹니다. 다음 단계로 <a href="https://shirtsroom.shop/">마포 셔츠룸 대표 실장 견적 테이블은 시간과 인원, 구성 기준으로 어떻게 보나요?</a>에서 다음 조건을 확정하세요. <a href="/posts/compare-001-1njstu3.html">관련 글 보기</a>에서 같은 각도의 글을 이어 볼 수 있습니다.</p>
+</section>
+<!-- bpaas-angle-batch-c1:end -->
+
  <section class="v-side-a0dt">
- <h1>상수 가라오케, 지금 바로 예약하세요</h1>
+ <div data-bpaas-demoted-h1="1">상수 가라오케, 지금 바로 예약하세요</div>
  <p>여유로운 공간과 정확한 사운드, 그리고 직관적인 예약 시스템이 당신을 기다립니다.</p>
  </section>
 
